@@ -27,6 +27,8 @@
 
   THE GAME LIST IS KEPT BY HAND. A slug added to arcade/games.json needs a card
   here too, and a game deployed but not promoted belongs under "Under arbeid".
+  Something that teaches rather than plays (Strum, the guitar tutor) is not an
+  arcade game and goes under "Øv og lær", outside the arcade, by the same rules.
   Each card's picture is a 960x600 WebP shot with tools/review/shot.sh at
   1280x800, and its icon is the game's own 192 px icon, both in assets/games/.
 
@@ -502,6 +504,7 @@
     <a class="brand" href="#top"><img src="assets/icon-180.png" alt="" width="30" height="30">GOPHER CLOUD</a>
     <nav>
       <a href="#spill"><span lang="nb">Spill</span><span lang="en">Games</span></a>
+      <a href="#laer"><span lang="nb">Øv og lær</span><span lang="en">Learn</span></a>
       <a href="#under-arbeid"><span lang="nb">Under arbeid</span><span lang="en">In the works</span></a>
       <a href="#om"><span lang="nb">Om</span><span lang="en">About</span></a>
     </nav>
@@ -721,6 +724,31 @@
             <ul class="meta"><li><span lang="nb">1 spiller</span><span lang="en">1 player</span></li><li><span lang="nb">Berøring · mus</span><span lang="en">Touch · mouse</span></li></ul>
             <details><summary><span lang="nb">Slik spiller du</span><span lang="en">How to play</span></summary><ul lang="nb"><li>Velg størrelse, fra 8×8 til 18×18, og vanskelighet. På Lett går ordene bortover og nedover, på Middels også på skrå, og på Vanskelig alle veier, også baklengs, med sjeldnere ord.</li><li>Dra fra første til siste bokstav i et ord, eller trykk på den første og så på den siste.</li><li>Mens du drar, viser en boble over fingeren hvilke bokstaver du har valgt.</li><li>Står du fast, trykk på et ord i lista, så blinker den første bokstaven.</li><li>Finn alle ordene, så blomstrer hagen. Brettet blir lagret underveis, og du kan lage nye brett så ofte du vil, også uten nett.</li></ul><ul lang="en"><li>Pick a size, from 8×8 to 18×18, and a difficulty. On Easy the words run across and down, on Medium diagonally too, and on Hard every way, backwards too, with rarer words.</li><li>Drag from a word's first letter to its last, or tap the first and then the last.</li><li>While you drag, a bubble above your finger shows the letters you have picked.</li><li>Stuck? Tap a word in the list and its first letter blinks.</li><li>Find every word and the garden blooms. Your board is saved as you go, and you can make new boards as often as you like, offline too.</li></ul><p class="kid" lang="nb">Ingen klokke og ingenting å tape. Velg Lett og 8×8 for de minste.</p><p class="kid" lang="en">No clock and nothing to lose. Pick Easy and 8×8 for the youngest.</p></details>
             <a class="play" href="/ordhagen/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12-7.5Z"/></svg><span lang="nb">Spill Ordhagen</span><span lang="en">Play Ordhagen</span></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="laer">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow"><span lang="nb">Utenfor arkaden</span><span lang="en">Outside the arcade</span></p>
+        <h2><span lang="nb">Øv og lær</span><span lang="en">Practice and learn</span></h2>
+        <p>
+          <span lang="nb">Ting som lærer deg noe på ordentlig, laget på samme måte som spillene: gratis, uten konto og uten sporing.</span>
+          <span lang="en">Things that teach you something for real, made the same way as the games: free, no account, no tracking.</span>
+        </p>
+      </div>
+      <div class="grid">
+        <article class="card" style="--accent:#f2b45a">
+          <a class="shot" href="/strum/" tabindex="-1" aria-hidden="true"><img src="assets/games/strum.webp" alt="" width="960" height="600" loading="lazy"></a>
+          <div class="card-body">
+            <div class="title"><img class="icon" src="assets/games/strum-icon.png" alt="" width="60" height="60" loading="lazy"><div><h3>Strum</h3><p class="tagline"><span lang="nb">Spill akkordene til melodien.</span><span lang="en">Play the chords to the melody.</span></p></div></div>
+            <p class="about"><span lang="nb">En gitarlærer i nettleseren. Melodien spiller, og du tar akkordene. Ved hvert akkordskifte stopper sangen, viser grepet og lytter gjennom mikrofonen til den hører akkorden. Så spiller den videre. Foreløpig bare på engelsk.</span><span lang="en">A guitar tutor in the browser. The melody plays and you play the chords. At every chord change the song stops, shows the shape and listens through the microphone until it hears the chord. Then it plays on. Only in English for now.</span></p>
+            <ul class="meta"><li><span lang="nb">1 spiller</span><span lang="en">1 player</span></li><li><span lang="nb">Gitar · mikrofon</span><span lang="en">Guitar · microphone</span></li></ul>
+            <details><summary><span lang="nb">Slik spiller du</span><span lang="en">How to play</span></summary><ul lang="nb"><li>Velg en sang. De letteste står først, og hver ny sang har med en akkord eller to du ikke har spilt før.</li><li>Tillat mikrofonen når nettleseren spør. Strum tar ikke opp noe og sender ingenting noe sted.</li><li>Ta grepet du ser, og slå an alle strengene uten kryss over seg. Når Strum hører akkorden, spiller melodien videre.</li><li>Tonene under grepet lyser når Strum hører dem. Er en av dem mørk, klinger ikke den strengen. Trykk fingeren litt hardere ned.</li><li>Står du fast, trykk «Skip chord» eller mellomromstasten.</li><li>Ni sanger, blant dem «Ro, ro, ro din båt», «Fader Jakob», «Lille Petter Edderkopp» og «Glade jul».</li></ul><ul lang="en"><li>Pick a song. The easiest come first, and each new song brings a chord or two you have not played before.</li><li>Allow the microphone when the browser asks. Strum records nothing and sends nothing anywhere.</li><li>Make the shape you see and strum every string without a cross over it. When Strum hears the chord, the melody plays on.</li><li>The notes under the shape light up when Strum hears them. If one stays dark, that string is not ringing. Press that finger down a little harder.</li><li>Stuck? Press “Skip chord” or the space bar.</li><li>Nine songs, among them four Norwegian children's songs and Amazing Grace.</li></ul><p class="kid" lang="nb">Fint for alle som nettopp har fått gitar: den første sangen trenger bare G og D.</p><p class="kid" lang="en">Good for anyone who has just got a guitar: the first song needs only G and D.</p></details>
+            <a class="play" href="/strum/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12-7.5Z"/></svg><span lang="nb">Spill Strum</span><span lang="en">Play Strum</span></a>
           </div>
         </article>
       </div>
